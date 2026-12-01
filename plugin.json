@@ -1,0 +1,5 @@
+{
+  "name": "gemini-web-bridge",
+  "version": "1.0.0",
+  "description": "Use your Gemini Web Bridge (127.0.0.1:18765) inside Antigravity via both a zero-token side-pane UI (MCP App) and MCP tools."
+}

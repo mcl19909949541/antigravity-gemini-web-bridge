@@ -1,0 +1,21 @@
+# Node / UI build
+node_modules/
+ui/panel.html
+
+# Python venv & caches
+engine/venv/
+**/__pycache__/
+*.pyc
+
+# Sensitive runtime state, auth, profiles, and user data
+engine/config.json
+engine/secrets.json
+engine/last_chat.json
+engine/chat_history.json
+engine/histories/
+engine/profiles/
+engine/logs/
+engine/media/
+engine/handoffs/
+engine/extra_extensions/
+engine/extension/src/shared/bridge-bootstrap.js
