@@ -10,8 +10,6 @@
 2. **侧边栏 MCP App 面板（零消耗 Antigravity 主额度）**
    * 通过 `Plugins > Gemini Web` 在侧边栏打开独立对话面板，直接与 `127.0.0.1:18765` 通信，完全不消耗 Antigravity 主模型额度；支持按网页 `<chatId>` 自动恢复历史记录，并可一键 `Send to Antigravity` 将结果送回主对话。
 
-> 本插件内置的后台服务与浏览器扩展精简改造自开源项目 [Krittof/gemini-web-bridge-cli](https://github.com/Krittof/gemini-web-bridge-cli)（MIT License），移除了独立黑框 CLI，改为由 Antigravity MCP 按需静默拉起与管理。
-
 ---
 
 ## 环境要求
